@@ -1,0 +1,11 @@
+# Runtime dependencies
+requests>=2.31      # HTTP client for the Open-Meteo archive API
+pandas>=2.0         # hourly -> daily aggregation, degree-day vectorization
+geopy>=2.4          # Nominatim geocoding + RateLimiter
+# urllib3 is pulled in by requests and used directly for retry config.
+
+# Web dashboard (needed only to run streamlit_app.py)
+streamlit>=1.49
+
+# Testing (optional; needed only to run test_weather_normalization.py)
+pytest>=7.4
